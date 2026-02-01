@@ -1,1 +1,30 @@
-web-vaibhavvvv
+# 🧳 Trip Planner – Django Web Application
+
+A Django-based **Trip Planner** web application that helps users explore places, find hotels, view weather information, and plan trips efficiently.
+
+---
+
+## 🚀 Features
+
+- 👤 User Authentication (Register / Login / Profile)
+- 🏨 Hotel listings near selected places
+- 📍 Place details with images
+- 🌦️ Real-time weather information
+- 🧠 AI-powered trip suggestions (Gemini / Groq integration)
+- 💾 Save trips and user feedback
+- 🖼️ Media uploads (hotels, places, profile pictures)
+- 🎨 Responsive UI using HTML, CSS & JavaScript
+
+---
+
+## 🛠️ Tech Stack
+
+- **Backend:** Django (Python)
+- **Frontend:** HTML, CSS, JavaScript
+- **Database:** SQLite (default)
+- **AI Integration:** Gemini / Groq API
+- **Static Files:** Django Static Files
+- **Version Control:** Git & GitHub
+
+---
+
